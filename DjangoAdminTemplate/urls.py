@@ -23,7 +23,7 @@ from django.views.generic import RedirectView
 
 urlpatterns = [
                   path('admin/', admin.site.urls),
-                  # path('catalog/', include('catalog.urls')),
+                  path('content/', include('content.urls')),
                   # path('account/', include('account.urls')),
                   # path('promocode/', include('promocode.urls')),
                   # path('', RedirectView.as_view(url='/catalog/', permanent=True)),

@@ -1,39 +1,9 @@
 msgid ""
 msgstr ""
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-18 11:12+0300\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-
-# Модели
-msgid "Product"
-msgstr "Продукт"
-
-msgid "Products"
-msgstr "Продукты"
-
-msgid "Main Model"
-msgstr "Основная модель"
-
-msgid "Main Models"
-msgstr "Основные модели"
-
-msgid "Test Model"
-msgstr "Тестовая модель"
-
-msgid "Test Models"
-msgstr "Тестовые модели"
-
-# Поля
-msgid "Name"
-msgstr "Название"
-
-msgid "Promocodes"
-msgstr "Промокоды"
-
-msgid "Promocode"
-msgstr "Промокод"
-
-msgid "Description"
-msgstr "Описание"
 
 msgid "Created at"
 msgstr "Дата создания"
@@ -41,8 +11,50 @@ msgstr "Дата создания"
 msgid "Updated at"
 msgstr "Дата изменения"
 
+# приложение Content
+msgid "Content"
+msgstr "Контент"
+
+msgid "Rule Image"
+msgstr "Картинки правил"
+
+msgid "Rule Images"
+msgstr "Картинки правил"
+
+# модель TextModel
 msgid "Text"
 msgstr "Текст"
+
+msgid "FAQ"
+msgstr "Вопросы и ответы"
+
+msgid "Texts"
+msgstr "Тексты"
+
+msgid "Key"
+msgstr "Ключ"
+
+msgid "Value"
+msgstr "Значение"
+
+# модель ClanModl
+msgid "Clans"
+msgstr "Кланы"
+
+msgid "Title"
+msgstr "Название"
+
+msgid "System Name"
+msgstr "Системное имя"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Answer"
+msgstr "Ответ"
+
+msgid "Question"
+msgstr "Вопрос"
 
 msgid "Number"
 msgstr "Число"
@@ -51,9 +63,11 @@ msgid "Date"
 msgstr "Дата"
 
 msgid "Image"
-msgstr "Изображеение"
+msgstr "Изображение"
 
 msgid "File"
 msgstr "Файл"
+
+
 
 
