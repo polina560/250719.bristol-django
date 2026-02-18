@@ -129,6 +129,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'ckeditor',
     'content.apps.ContentConfig',
+    'game.apps.GameConfig',
+
 ]
 
 MIDDLEWARE = [

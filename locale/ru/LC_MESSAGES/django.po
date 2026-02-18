@@ -21,9 +21,16 @@ msgstr "Картинки правил"
 msgid "Rule Images"
 msgstr "Картинки правил"
 
+
+msgid "Game Settings"
+msgstr "Игровые настройик"
+
 # модель TextModel
 msgid "Text"
 msgstr "Текст"
+
+msgid "Game"
+msgstr "Игра"
 
 msgid "FAQ"
 msgstr "Вопросы и ответы"
@@ -40,6 +47,9 @@ msgstr "Значение"
 # модель ClanModl
 msgid "Clans"
 msgstr "Кланы"
+
+msgid "Bonus items"
+msgstr "Предметы"
 
 msgid "Title"
 msgstr "Название"
@@ -67,6 +77,30 @@ msgstr "Изображение"
 
 msgid "File"
 msgstr "Файл"
+
+msgid "Price"
+msgstr "Цена"
+
+msgid "Reward"
+msgstr "Размер награды"
+
+msgid "Universal coupon"
+msgstr "Универсальный купон"
+
+msgid "Is shop"
+msgstr "Для лавки"
+
+msgid "Is box"
+msgstr "Для сундука"
+
+msgid "Is system"
+msgstr "Создано системой"
+
+msgid "Chance"
+msgstr "Шанс в сундуке"
+
+msgid "Position "
+msgstr "Позиция"
 
 
 

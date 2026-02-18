@@ -24,12 +24,12 @@ from django.views.generic import RedirectView
 urlpatterns = [
                   path('admin/', admin.site.urls),
                   path('content/', include('content.urls')),
-                  # path('account/', include('account.urls')),
+                  path('game/', include('game.urls')),
                   # path('promocode/', include('promocode.urls')),
                   # path('', RedirectView.as_view(url='/catalog/', permanent=True)),
 
-                  path('admin/auth/user/', lambda request: redirect('/admin/account/customuser/')),
-                  path('admin/auth/user/add/', lambda request: redirect('/admin/account/customuser/add/')),
+                  # path('admin/auth/user/', lambda request: redirect('/admin/account/customuser/')),
+                  # path('admin/auth/user/add/', lambda request: redirect('/admin/account/customuser/add/')),
 
                   # path('ckeditor/', include('ckeditor_uploader.urls')),
               ] + static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

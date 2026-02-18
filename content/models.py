@@ -15,6 +15,9 @@ class TextModel(models.Model):
         verbose_name = _('Text')  # Название в единственном числе
         verbose_name_plural = _('Texts')  # Название во множественном числе
 
+    def __str__(self):
+        return self.key
+
 class ClanModel(models.Model):
     title = models.CharField(verbose_name=_('Title'), max_length=255, null=True)
     system_name = models.CharField(verbose_name=_('System Name'), max_length=255, null=True)
@@ -28,6 +31,9 @@ class ClanModel(models.Model):
         verbose_name = _('Clan')
         verbose_name_plural = _('Clans')
 
+    def __str__(self):
+        return self.title
+
 class FAQModel(models.Model):
     position = models.IntegerField(verbose_name=_('Position'), null=True)
     question = models.CharField(verbose_name=_('Question'), max_length=255, null=True)
@@ -39,6 +45,9 @@ class FAQModel(models.Model):
     class Meta:
         verbose_name = _('FAQ')
         verbose_name_plural = _('FAQ')
+
+    def __str__(self):
+        return self.question
 
 class RuleImageModel(models.Model):
     position = models.IntegerField(verbose_name=_('Position'), default=0)
